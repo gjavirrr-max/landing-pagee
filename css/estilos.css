@@ -1,0 +1,154 @@
+/* LANDING PORTFOLIO M3 */
+
+/* LANDING M3 */
+
+.landing {
+    background-color: #f8f8f6;
+    color: #6f6f6f;
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.landing-header {
+    width: 90%;
+    margin: 2rem auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.landing-header a {
+    color: #777777;
+    text-decoration: none;
+    font-size: 0.8rem;
+    letter-spacing: 0.25rem;
+}
+
+.landing-header nav a {
+    margin-left: 2rem;
+}
+
+.landing-main {
+    width: 90%;
+    margin: 4rem auto 0 auto;
+}
+
+.presentacion {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 5rem;
+    align-items: center;
+    position: relative;
+}
+
+.foto-perfil {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+}
+
+.bloque-texto {
+    position: relative;
+    padding: 3rem 2rem;
+}
+
+.bloque-texto p {
+    width: 80%;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 1rem;
+    position: relative;
+    z-index: 2;
+}
+
+.bloque-texto strong {
+    color: #666666;
+}
+
+.link-proyecto {
+    color: #690000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.curva {
+    position: absolute;
+    width: 620px;
+    height: 260px;
+    border: 1px solid #777777;
+    border-right: none;
+    border-radius: 50%;
+    left: -120px;
+    z-index: 1;
+}
+
+.curva-uno {
+    top: -40px;
+    transform: rotate(-18deg);
+}
+
+.curva-dos {
+    bottom: -40px;
+    transform: rotate(18deg);
+}
+
+.nombre-grande h1 {
+    font-size: 7rem;
+    font-weight: normal;
+    color: #760000;
+    margin-top: 3rem;
+    letter-spacing: -0.2rem;
+}
+
+.landing-footer {
+    width: 90%;
+    margin: 3rem auto 2rem auto;
+    color: #777777;
+    font-size: 0.8rem;
+    letter-spacing: 0.15rem;
+}
+
+/* RESPONSIVE LANDING */
+
+@media screen and (max-width: 768px) {
+
+    .landing-header {
+        display: block;
+    }
+
+    .landing-header nav {
+        margin-top: 1.5rem;
+    }
+
+    .landing-header nav a {
+        display: block;
+        margin-left: 0;
+        margin-bottom: 1rem;
+    }
+
+    .presentacion {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .foto-perfil {
+        max-width: 100%;
+    }
+
+    .bloque-texto {
+        padding: 2rem 0;
+    }
+
+    .bloque-texto p {
+        width: 100%;
+    }
+
+    .curva {
+        display: none;
+    }
+
+    .nombre-grande h1 {
+        font-size: 3.2rem;
+        letter-spacing: -0.1rem;
+    }
+}
